@@ -1,0 +1,12 @@
+{"status":"ok"}
+{"service":"demo-app","version":"1.0.0"}
+02:43:05 [Info] Promoted image pipeline-lab to: docker-release-local repository.
+02:43:05 [Info] Found 11 artifacts.
+{"status":"ok"}
+{"health_url":"/health","service":"demo-app","version":"1.0.1"}
+02:43:20 [Info] Promoted image pipeline-lab to: docker-release-local repository.
+02:43:20 [Info] Found 11 artifacts.
+docker-staging-local 1.0.0 sha256:a0b3ad2d0ce5
+docker-release-local 1.0.0 sha256:a0b3ad2d0ce5
+docker-staging-local 1.0.1 sha256:9d2d5f1b407c
+docker-release-local 1.0.1 sha256:9d2d5f1b407c

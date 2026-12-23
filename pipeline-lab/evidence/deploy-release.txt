@@ -1,0 +1,13 @@
+{"status":"ok"}
+{"service":"demo-app","version":"1.0.0"}
+localhost:8081/docker-release-local/pipeline-lab:1.0.0 (healthy)
+Deploy 1.0.0: 3s
+{"status":"ok"}
+{"health_url":"/health","service":"demo-app","version":"1.0.1"}
+localhost:8081/docker-release-local/pipeline-lab:1.0.1 (healthy)
+Deploy 1.0.1: 14s
+{"status":"ok"}
+{"service":"demo-app","version":"1.0.0"}
+localhost:8081/docker-release-local/pipeline-lab:1.0.0 (healthy)
+Deploy 1.0.0: 13s
+pipeline-deploy-app-1 Up 6 seconds (healthy)

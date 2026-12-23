@@ -1,0 +1,10 @@
+Digest: sha256:a966f30d229bcce56e6c108a3c4a94e80ac6cf4a556648ba67b1109112690fa6
+Status: Downloaded newer image for ghcr.io/andrew-yerdna/pipeline-lab:1.0.0
+ghcr.io/andrew-yerdna/pipeline-lab:1.0.0
+{"status":"ok"}
+{"service":"demo-app","version":"1.0.0"}
+Digest: sha256:0032fb9de05ed29f50e70846919a0fa69ed7b6e43f516557961a8812dee287cd
+Status: Downloaded newer image for ghcr.io/andrew-yerdna/pipeline-lab:1.0.1
+ghcr.io/andrew-yerdna/pipeline-lab:1.0.1
+{"status":"ok"}
+{"health_url":"/health","service":"demo-app","version":"1.0.1"}

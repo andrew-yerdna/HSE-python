@@ -1,0 +1,7 @@
+OK
+docker-staging-local LOCAL OK
+docker-release-local LOCAL OK
+docker-ghcr REMOTE OK
+docker VIRTUAL OK
+{"status":"ok"}
+{"service":"demo-app","version":"0.1.0"}

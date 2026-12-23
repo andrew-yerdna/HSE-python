@@ -1,0 +1,7 @@
+docker-ghcr-cache/andrew-yerdna/pipeline-lab/0.1.0/manifest.json
+docker-ghcr-cache/andrew-yerdna/pipeline-lab/1.0.0/manifest.json
+docker-ghcr-cache/andrew-yerdna/pipeline-lab/1.0.1/manifest.json
+docker-staging-local/pipeline-lab/1.0.0/manifest.json
+docker-staging-local/pipeline-lab/1.0.1/manifest.json
+docker-release-local/pipeline-lab/1.0.0/manifest.json
+docker-release-local/pipeline-lab/1.0.1/manifest.json
