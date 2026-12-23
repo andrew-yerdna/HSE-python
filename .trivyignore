@@ -1,0 +1,2 @@
+# No CVE exemptions. Review unresolved findings on each base image refresh.
+# Any future exception requires a package, rationale, owner and expiry date.

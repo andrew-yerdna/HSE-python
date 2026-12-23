@@ -1,0 +1,10 @@
+BEFORE sha256:66b9f69feef8
+HIGH,CRITICAL: 54 {'affected': 52, 'fix_deferred': 1, 'fixed': 1}
+With fixes: 1
+CVE-2025-47273 setuptools@70.3.0 fixed in 78.1.1
+1.0.0 sha256:c0539866539e
+HIGH,CRITICAL: 53 {'affected': 52, 'fix_deferred': 1}
+With fixes: 0
+1.0.1 sha256:aed3c622b933
+HIGH,CRITICAL: 53 {'affected': 52, 'fix_deferred': 1}
+With fixes: 0

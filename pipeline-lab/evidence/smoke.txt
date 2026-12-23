@@ -1,0 +1,9 @@
+curl: (56) Recv failure: Connection reset by peer
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+curl: (22) The requested URL returned error: 500
+HTTP 500 test exit: 22
+{"status":"ok"}
+{"service":"demo-app","version":"1.0.1"}

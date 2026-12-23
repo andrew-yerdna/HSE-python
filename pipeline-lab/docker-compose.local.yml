@@ -1,0 +1,4 @@
+services:
+  app:
+    image: pipeline-lab:${VERSION:?set VERSION}
+    pull_policy: never
