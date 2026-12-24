@@ -1,0 +1,48 @@
+pro02-publish/publish.sh: line 6: ART_PASSWORD: Задайте переменную ART_PASSWORD
+exit code: 1
+Опубликовано: myapp-local/myapp/1.2.0/myapp-1.2.0.tar.gz (HTTP 201)
+SHA-256 после скачивания совпадает: d45b98ea9299ef228bfe5df5c67eb0ac14478062b3b3975bd24443fbbb7fe5d5
+600
+[ {
+  "key" : "example-repo-local",
+  "description" : "Example artifactory repository",
+  "type" : "LOCAL",
+  "url" : "http://127.0.0.1:19081/artifactory/example-repo-local",
+  "packageType" : "Generic"
+}, {
+  "key" : "maven-local",
+  "description" : "",
+  "type" : "LOCAL",
+  "url" : "http://127.0.0.1:19081/artifactory/maven-local",
+  "packageType" : "Maven"
+}, {
+  "key" : "myapp-dev-local",
+  "description" : "",
+  "type" : "LOCAL",
+  "url" : "http://127.0.0.1:19081/artifactory/myapp-dev-local",
+  "packageType" : "Generic"
+}, {
+  "key" : "myapp-local",
+  "description" : "",
+  "type" : "LOCAL",
+  "url" : "http://127.0.0.1:19081/artifactory/myapp-local",
+  "packageType" : "Generic"
+}, {
+  "key" : "myapp-prod-local",
+  "description" : "",
+  "type" : "LOCAL",
+  "url" : "http://127.0.0.1:19081/artifactory/myapp-prod-local",
+  "packageType" : "Generic"
+}, {
+  "key" : "maven-central",
+  "description" : "",
+  "type" : "REMOTE",
+  "url" : "https://repo1.maven.org/maven2/",
+  "packageType" : "Maven"
+}, {
+  "key" : "myapp-all",
+  "description" : "",
+  "type" : "VIRTUAL",
+  "url" : "http://127.0.0.1:19081/artifactory/myapp-all",
+  "packageType" : "Maven"
+} ]

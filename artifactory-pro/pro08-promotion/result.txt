@@ -1,0 +1,4 @@
+promo.tar.gz: OK
+dev   d45b98ea9299ef228bfe5df5c67eb0ac14478062b3b3975bd24443fbbb7fe5d5
+prod  d45b98ea9299ef228bfe5df5c67eb0ac14478062b3b3975bd24443fbbb7fe5d5
+d45b98ea9299ef228bfe5df5c67eb0ac14478062b3b3975bd24443fbbb7fe5d5  promo.tar.gz

@@ -1,0 +1,10 @@
+Опубликовано: myapp-local/myapp/1.0.0/myapp-1.0.0.tar.gz (HTTP 201)
+SHA-256 после скачивания совпадает: 44411569efbfdb6692b9d0f8dd5f3bc87893049e0534fc9c0d53d5483949d10a
+Опубликовано: myapp-local/myapp/1.0.1/myapp-1.0.1.tar.gz (HTTP 201)
+SHA-256 после скачивания совпадает: 602a51558a41572904c5bfb9d906dea5788a7084652772c920d9c0582df5d3fe
+Опубликовано: myapp-local/myapp/1.0.2/myapp-1.0.2.tar.gz (HTTP 201)
+SHA-256 после скачивания совпадает: 316cc6ee1395d204aa17284a2726ee35608f5db7daba02b31c251aeadb36c1d8
+Опубликовано: myapp-local/myapp/1.0.3/myapp-1.0.3.tar.gz (HTTP 201)
+SHA-256 после скачивания совпадает: b13c50a664a1c3442249ae255647ef83b7c581f132be53b8577de6fb1eeaeb3f
+Опубликовано: myapp-local/myapp/1.0.4/myapp-1.0.4.tar.gz (HTTP 201)
+SHA-256 после скачивания совпадает: b43f7ad5af6255bd3c41c7e66cb249e01e4263792d17703dffad5c35a31d26f6

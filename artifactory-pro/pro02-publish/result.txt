@@ -1,0 +1,5 @@
+Опубликовано: myapp-local/myapp/1.1.0/myapp-1.1.0.tar.gz (HTTP 201)
+SHA-256 после скачивания совпадает: 98ed3ef5d569eb16edf6d6692969b0fcd44adc3636f253219fb33fdf7625787c
+Неверный пароль
+Ошибка публикации: HTTP 401
+exit code: 1
