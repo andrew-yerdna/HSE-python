@@ -1,0 +1,5 @@
+-rwxrwxrwx 1 andrew andrew 205 Dec 24 03:11 myapp-1.0.0.tar.gz
+./
+./main.py
+./VERSION
+hello from myapp
